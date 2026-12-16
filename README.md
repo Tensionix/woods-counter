@@ -10,13 +10,13 @@
 
 **Version 0.3.1** · 2026-12-16 · 68.2 MB
 
-- [Direct download](https://dl.audion.dev/woods-counter/0.3.1/Audion_Woods_Counter_v0.3.1_Full.zip) — unmetered, no rate limits
+- [Direct download](https://dl.audion.dev/woods-counter/0.3.1/Audion_Woods_Counter_v0.3.1.zip) — unmetered, no rate limits
 - [Project page](https://audion.dev/downloads/woods-counter) — every version and how to install
 - [GitHub release](https://github.com/Tensionix/woods-counter/releases/tag/v0.3.1)
 
 <p align="center"><img src="Docs/screenshot.png" alt="The program window" width="560"></p>
 
-`SHA-256: 1005e2a83c129be342eb47b50a182888c98228599e84115500d004739db34b9d`
+`SHA-256: 0ead5d13a8e2644fa839e1d438b46c7cdb7cd2c4fd266cc0b0282912d911ff14`
 
 ---
 

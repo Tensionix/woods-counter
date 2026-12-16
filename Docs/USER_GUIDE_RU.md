@@ -1,4 +1,4 @@
-# Audion Woods Counter 0.3.0 · Руководство
+# Audion Woods Counter 0.3.1 · Руководство
 
 [English](USER_GUIDE_EN.md) · [Первый запуск](FirstRun.md) · [Обзор](README_RU.md)
 

@@ -1,5 +1,70 @@
 [
   {
+    "name": "Audion CrownMix 81",
+    "version": "81",
+    "license": "Apache-2.0",
+    "source": "model-weights",
+    "license_files": [
+      "licenses/THIRD_PARTY_NOTICES.txt"
+    ],
+    "license_fingerprint": "7723f247ae37dc185558da3b098769627d7dfdce297e72ba0ff7b00c8c4b4624",
+    "legal_document_hashes": [
+      "508e705431209b3865e1215c827688f91880b95a1363397d6af7b71091a23923"
+    ]
+  },
+  {
+    "name": "Audion CrownNet 01",
+    "version": "01",
+    "license": "Apache-2.0",
+    "source": "model-weights",
+    "license_files": [
+      "licenses/THIRD_PARTY_NOTICES.txt"
+    ],
+    "license_fingerprint": "e920fd526ec3fd3545a68933dc8cd3dc9430d2654f9d15554b62a2da5e580918",
+    "legal_document_hashes": [
+      "757d838d61c1f838d7c4930612f9df38197ed703eb7ba2fd6d8ae4dbac3477ce"
+    ]
+  },
+  {
+    "name": "Audion CrownNet 02",
+    "version": "02",
+    "license": "Apache-2.0",
+    "source": "model-weights",
+    "license_files": [
+      "licenses/THIRD_PARTY_NOTICES.txt"
+    ],
+    "license_fingerprint": "f46a991f2aca4951ef38d19cd7466d9af68b57eb46935d094e6cefd59be5e0a2",
+    "legal_document_hashes": [
+      "757d838d61c1f838d7c4930612f9df38197ed703eb7ba2fd6d8ae4dbac3477ce"
+    ]
+  },
+  {
+    "name": "Audion CrownNet 03",
+    "version": "03",
+    "license": "Apache-2.0",
+    "source": "model-weights",
+    "license_files": [
+      "licenses/THIRD_PARTY_NOTICES.txt"
+    ],
+    "license_fingerprint": "23322e9cb9e296df39a3cdfa765d4d55b0fb899d51051edaeb13a0c00be2bf76",
+    "legal_document_hashes": [
+      "757d838d61c1f838d7c4930612f9df38197ed703eb7ba2fd6d8ae4dbac3477ce"
+    ]
+  },
+  {
+    "name": "Audion CrownNet 04",
+    "version": "04",
+    "license": "Apache-2.0",
+    "source": "model-weights",
+    "license_files": [
+      "licenses/THIRD_PARTY_NOTICES.txt"
+    ],
+    "license_fingerprint": "509c9e19ab71b011a8671227bdb9aad855469ef5b013b95b588032f9e6f6a5f9",
+    "legal_document_hashes": [
+      "757d838d61c1f838d7c4930612f9df38197ed703eb7ba2fd6d8ae4dbac3477ce"
+    ]
+  },
+  {
     "name": "Audion launcher",
     "version": "bundled",
     "license": "Audion own code",

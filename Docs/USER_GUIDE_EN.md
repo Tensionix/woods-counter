@@ -1,4 +1,4 @@
-# Audion Woods Counter 0.3.0 · User guide
+# Audion Woods Counter 0.3.1 · User guide
 
 [Русский](USER_GUIDE_RU.md) · [Overview](README_EN.md)
 

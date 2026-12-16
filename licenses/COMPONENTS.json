@@ -1,10 +1,186 @@
 {
   "schema": "audion.build_licenses.components.v1",
-  "generated_utc": "2026-12-16T13:04:56Z",
+  "project_license": "Apache-2.0",
+  "generated_utc": "2026-12-16T13:49:01Z",
   "project_id": "audion-woods-counter",
   "project_name": "Audion Woods Counter",
   "scan_root": ".",
   "components": [
+    {
+      "id": "audion-crownmix-81",
+      "name": "Audion CrownMix 81",
+      "normalized_name": "audion-crownmix-81",
+      "version": "81",
+      "license_summary": "Apache-2.0",
+      "license_expression": "Apache-2.0",
+      "linkage": "data",
+      "source_kind": "model-weights",
+      "bundled": true,
+      "optional_runtime": false,
+      "provider": "Audion",
+      "artifact_sha256": "d456d293c12b47fc36d1a411ab67a81de963b6b385a81764a0486aacf6eb2d01",
+      "artifact_path": "system_core/nets/mix81.pt",
+      "obligation_class": "permissive",
+      "redistributable": true,
+      "source_reference": {
+        "type": "model",
+        "url": "https://doi.org/10.5281/zenodo.11617167",
+        "version": "81"
+      },
+      "legal_documents": [
+        {
+          "sha256": "508e705431209b3865e1215c827688f91880b95a1363397d6af7b71091a23923",
+          "display_name": "Audion CrownMix 81 — provenance",
+          "source_path": "config/model_assets.json",
+          "raw_size": 245
+        }
+      ],
+      "metadata": {
+        "provenance": "Audion counting network. Beeldmateriaal Nederland / PDOK (CC BY 4.0), Rijkswaterstaat / AHN (CC0) and Restor OAM-TCD, Veitch-Michaelis et al. (CC BY 4.0). Source imagery not included. Attribution, dataset revision and methods in Docs/Sources.md.",
+        "training": "PDOK and OAM-TCD, 12,000 steps."
+      },
+      "license_fingerprint": "7723f247ae37dc185558da3b098769627d7dfdce297e72ba0ff7b00c8c4b4624"
+    },
+    {
+      "id": "audion-crownnet-01",
+      "name": "Audion CrownNet 01",
+      "normalized_name": "audion-crownnet-01",
+      "version": "01",
+      "license_summary": "Apache-2.0",
+      "license_expression": "Apache-2.0",
+      "linkage": "data",
+      "source_kind": "model-weights",
+      "bundled": true,
+      "optional_runtime": false,
+      "provider": "Audion",
+      "artifact_sha256": "7109822d90a527f41e76dbce1132a19f2a719fd7c48cfa05e0d846307cf1bf1e",
+      "artifact_path": "system_core/nets/crown01.pt",
+      "obligation_class": "permissive",
+      "redistributable": true,
+      "source_reference": {
+        "type": "model",
+        "url": "Docs/Sources.md",
+        "version": "01"
+      },
+      "legal_documents": [
+        {
+          "sha256": "757d838d61c1f838d7c4930612f9df38197ed703eb7ba2fd6d8ae4dbac3477ce",
+          "display_name": "Audion CrownNet 01 — provenance",
+          "source_path": "config/model_assets.json",
+          "raw_size": 164
+        }
+      ],
+      "metadata": {
+        "provenance": "Audion base network. Beeldmateriaal Nederland / PDOK 2024 (CC BY 4.0), Rijkswaterstaat / AHN (CC0). Image and elevation layers are not bundled. See Docs/Sources.md.",
+        "training": "PDOK 2024 aerial imagery and AHN elevation references."
+      },
+      "license_fingerprint": "e920fd526ec3fd3545a68933dc8cd3dc9430d2654f9d15554b62a2da5e580918"
+    },
+    {
+      "id": "audion-crownnet-02",
+      "name": "Audion CrownNet 02",
+      "normalized_name": "audion-crownnet-02",
+      "version": "02",
+      "license_summary": "Apache-2.0",
+      "license_expression": "Apache-2.0",
+      "linkage": "data",
+      "source_kind": "model-weights",
+      "bundled": true,
+      "optional_runtime": false,
+      "provider": "Audion",
+      "artifact_sha256": "958440eb68f1914cc4dd6f5067b1ffefe17bd5477b383b2f3eb5612698de1afd",
+      "artifact_path": "system_core/nets/crown02.pt",
+      "obligation_class": "permissive",
+      "redistributable": true,
+      "source_reference": {
+        "type": "model",
+        "url": "Docs/Sources.md",
+        "version": "02"
+      },
+      "legal_documents": [
+        {
+          "sha256": "757d838d61c1f838d7c4930612f9df38197ed703eb7ba2fd6d8ae4dbac3477ce",
+          "display_name": "Audion CrownNet 02 — provenance",
+          "source_path": "config/model_assets.json",
+          "raw_size": 164
+        }
+      ],
+      "metadata": {
+        "provenance": "Audion base network. Beeldmateriaal Nederland / PDOK 2024 (CC BY 4.0), Rijkswaterstaat / AHN (CC0). Image and elevation layers are not bundled. See Docs/Sources.md.",
+        "training": "PDOK 2024 aerial imagery and AHN elevation references."
+      },
+      "license_fingerprint": "f46a991f2aca4951ef38d19cd7466d9af68b57eb46935d094e6cefd59be5e0a2"
+    },
+    {
+      "id": "audion-crownnet-03",
+      "name": "Audion CrownNet 03",
+      "normalized_name": "audion-crownnet-03",
+      "version": "03",
+      "license_summary": "Apache-2.0",
+      "license_expression": "Apache-2.0",
+      "linkage": "data",
+      "source_kind": "model-weights",
+      "bundled": true,
+      "optional_runtime": false,
+      "provider": "Audion",
+      "artifact_sha256": "a895fb5e87606d279c564fbf98d91e24025eebda861c562b3910bd3451e2683c",
+      "artifact_path": "system_core/nets/crown03.pt",
+      "obligation_class": "permissive",
+      "redistributable": true,
+      "source_reference": {
+        "type": "model",
+        "url": "Docs/Sources.md",
+        "version": "03"
+      },
+      "legal_documents": [
+        {
+          "sha256": "757d838d61c1f838d7c4930612f9df38197ed703eb7ba2fd6d8ae4dbac3477ce",
+          "display_name": "Audion CrownNet 03 — provenance",
+          "source_path": "config/model_assets.json",
+          "raw_size": 164
+        }
+      ],
+      "metadata": {
+        "provenance": "Audion base network. Beeldmateriaal Nederland / PDOK 2024 (CC BY 4.0), Rijkswaterstaat / AHN (CC0). Image and elevation layers are not bundled. See Docs/Sources.md.",
+        "training": "PDOK 2024 aerial imagery and AHN elevation references."
+      },
+      "license_fingerprint": "23322e9cb9e296df39a3cdfa765d4d55b0fb899d51051edaeb13a0c00be2bf76"
+    },
+    {
+      "id": "audion-crownnet-04",
+      "name": "Audion CrownNet 04",
+      "normalized_name": "audion-crownnet-04",
+      "version": "04",
+      "license_summary": "Apache-2.0",
+      "license_expression": "Apache-2.0",
+      "linkage": "data",
+      "source_kind": "model-weights",
+      "bundled": true,
+      "optional_runtime": false,
+      "provider": "Audion",
+      "artifact_sha256": "2e255610496266a9c0afcbfa9bf72e5481d12df6c006da48f77f295e7889b7e7",
+      "artifact_path": "system_core/nets/crown04.pt",
+      "obligation_class": "permissive",
+      "redistributable": true,
+      "source_reference": {
+        "type": "model",
+        "url": "Docs/Sources.md",
+        "version": "04"
+      },
+      "legal_documents": [
+        {
+          "sha256": "757d838d61c1f838d7c4930612f9df38197ed703eb7ba2fd6d8ae4dbac3477ce",
+          "display_name": "Audion CrownNet 04 — provenance",
+          "source_path": "config/model_assets.json",
+          "raw_size": 164
+        }
+      ],
+      "metadata": {
+        "provenance": "Audion base network. Beeldmateriaal Nederland / PDOK 2024 (CC BY 4.0), Rijkswaterstaat / AHN (CC0). Image and elevation layers are not bundled. See Docs/Sources.md.",
+        "training": "PDOK 2024 aerial imagery and AHN elevation references."
+      },
+      "license_fingerprint": "509c9e19ab71b011a8671227bdb9aad855469ef5b013b95b588032f9e6f6a5f9"
+    },
     {
       "id": "audion-launcher",
       "name": "Audion launcher",
@@ -17,7 +193,7 @@
       "bundled": true,
       "optional_runtime": false,
       "provider": "",
-      "artifact_sha256": "9678524db5197659b0e5c3a667f6aca55f6a470764c59453b245c473badce2ec",
+      "artifact_sha256": "24b3d1db7a9168e9422ae0ed8c630bba7762aa4c5340463ed2bff1e734f9472d",
       "artifact_path": "Start.exe",
       "obligation_class": "permissive",
       "redistributable": true,

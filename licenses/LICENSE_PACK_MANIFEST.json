@@ -1,0 +1,36 @@
+{
+  "schema": "audion.build_licenses.pack_manifest.v1",
+  "generated_utc": "2026-12-16T13:04:56Z",
+  "run_id": "20261216T130456Z_audion-woods-counter_bc2d4cf7",
+  "project_id": "audion-woods-counter",
+  "project_name": "Audion Woods Counter",
+  "scan_root": ".",
+  "output_dir": "licenses",
+  "files": [
+    {
+      "name": "THIRD_PARTY_NOTICES.txt",
+      "sha256": "1c12022cdd556500f765a9e29605a75126b2b237044411777e3fbbba9966829d",
+      "size": 244710
+    },
+    {
+      "name": "SOURCE_CODE_AVAILABILITY.txt",
+      "sha256": "4ac93cbf99dcd4bd031de7e401878a2d3d6de68c1d48bf3ddd99ff4d8c4b76e6",
+      "size": 3647
+    },
+    {
+      "name": "COMPONENTS.json",
+      "sha256": "930bae047d406e150406c880a38237680882868f6b6ca37c2e5e995383285efa",
+      "size": 36101
+    },
+    {
+      "name": "_records.json",
+      "sha256": "483e652a2a67f13045654e58f914631c6c13464e2468e72554a39c56b152eec6",
+      "size": 9438
+    },
+    {
+      "name": "LICENSE_SCAN_REPORT.md",
+      "sha256": "7dddfbda44dc3bea4448bba7618c08451a26db1c77f899159cc8e1e503bdd85e",
+      "size": 2534
+    }
+  ]
+}

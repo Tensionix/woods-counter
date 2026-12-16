@@ -5,17 +5,18 @@
   <a href="https://audion.dev/downloads/woods-counter"><img alt="Windows" src="https://img.shields.io/badge/Windows-10%20%7C%2011-0b6db8?style=flat-square&logo=windows&logoColor=white"></a>
   <a href="https://github.com/Tensionix/woods-counter/releases/latest"><img alt="Release" src="https://img.shields.io/github/v/release/Tensionix/woods-counter?style=flat-square&label=release&color=2a7488"></a>
   <a href="https://github.com/Tensionix/woods-counter/releases"><img alt="Downloads" src="https://img.shields.io/github/downloads/Tensionix/woods-counter/total?style=flat-square&label=downloads&color=5fd08a"></a>
-  <a href="https://github.com/Tensionix/woods-counter/blob/main/LICENSE"><img alt="License" src="https://img.shields.io/github/license/Tensionix/woods-counter?style=flat-square&color=5fd08a&logo=apache&logoColor=white&cacheSeconds=3600"></a>
+  <a href="https://github.com/Tensionix/woods-counter/blob/main/LICENSE"><img alt="License" src="https://img.shields.io/github/license/Tensionix/woods-counter?style=flat-square&color=5fd08a&cacheSeconds=3600"></a>
 </p>
 
-**Version 0.3.0** · 2026-12-16 · 68.2 MB
+**Version 0.3.1** · 2026-12-16 · 68.2 MB
 
-- [Direct download](https://audion.dev/get/woods-counter/0.3.0/Audion_Woods_Counter_v0.3.0_Full.zip) — unmetered, no rate limits
+- [Direct download](https://dl.audion.dev/woods-counter/0.3.1/Audion_Woods_Counter_v0.3.1_Full.zip) — unmetered, no rate limits
 - [Project page](https://audion.dev/downloads/woods-counter) — every version and how to install
+- [GitHub release](https://github.com/Tensionix/woods-counter/releases/tag/v0.3.1)
 
 <p align="center"><img src="Docs/screenshot.png" alt="The program window" width="560"></p>
 
-`SHA-256: 0cf43cf3fad13a440d7bdc69e6a8b63085e3d82f30e02030b367f5c5276a5ac8`
+`SHA-256: 1005e2a83c129be342eb47b50a182888c98228599e84115500d004739db34b9d`
 
 ---
 
